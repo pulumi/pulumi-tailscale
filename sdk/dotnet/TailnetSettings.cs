@@ -103,6 +103,7 @@ namespace Pulumi.Tailscale
         /// Whether regional routing is enabled for the tailnet. This is a deprecated view of `RouteSelection`, and is equivalent to `RouteSelection = "regional-routing"`. Setting both `RegionalRoutingOn` and `RouteSelection` in the same configuration is an error.
         /// </summary>
         [Output("regionalRoutingOn")]
+        [Obsolete(@"Deprecated starting 2026-10-09; prefer setting RouteSelection instead.")]
         public Output<bool> RegionalRoutingOn { get; private set; } = null!;
 
         /// <summary>
@@ -221,6 +222,7 @@ namespace Pulumi.Tailscale
         /// Whether regional routing is enabled for the tailnet. This is a deprecated view of `RouteSelection`, and is equivalent to `RouteSelection = "regional-routing"`. Setting both `RegionalRoutingOn` and `RouteSelection` in the same configuration is an error.
         /// </summary>
         [Input("regionalRoutingOn")]
+        [Obsolete(@"Deprecated starting 2026-10-09; prefer setting RouteSelection instead.")]
         public Input<bool>? RegionalRoutingOn { get; set; }
 
         /// <summary>
@@ -301,6 +303,7 @@ namespace Pulumi.Tailscale
         /// Whether regional routing is enabled for the tailnet. This is a deprecated view of `RouteSelection`, and is equivalent to `RouteSelection = "regional-routing"`. Setting both `RegionalRoutingOn` and `RouteSelection` in the same configuration is an error.
         /// </summary>
         [Input("regionalRoutingOn")]
+        [Obsolete(@"Deprecated starting 2026-10-09; prefer setting RouteSelection instead.")]
         public Input<bool>? RegionalRoutingOn { get; set; }
 
         /// <summary>
