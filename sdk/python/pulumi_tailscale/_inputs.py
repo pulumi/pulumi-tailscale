@@ -264,87 +264,87 @@ class DnsConfigurationSplitDnNameserverArgs:
 
 
 class GetDevicesDeviceArgsDict(TypedDict):
-    addresses: Sequence[_builtins.str]
+    addresses: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     The list of device's IPs
     """
-    authorized: _builtins.bool
+    authorized: pulumi.Input[_builtins.bool]
     """
     Whether the device is authorized to access the tailnet
     """
-    blocks_incoming_connections: _builtins.bool
+    blocks_incoming_connections: pulumi.Input[_builtins.bool]
     """
     Whether the device blocks incoming connections
     """
-    client_version: _builtins.str
+    client_version: pulumi.Input[_builtins.str]
     """
     The Tailscale client version running on the device
     """
-    created: _builtins.str
+    created: pulumi.Input[_builtins.str]
     """
     The creation time of the device
     """
-    expires: _builtins.str
+    expires: pulumi.Input[_builtins.str]
     """
     The expiry time of the device's key
     """
-    hostname: _builtins.str
+    hostname: pulumi.Input[_builtins.str]
     """
     The short hostname of the device
     """
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The ID of this resource.
     """
-    is_external: _builtins.bool
+    is_external: pulumi.Input[_builtins.bool]
     """
     Whether the device is marked as external
     """
-    key_expiry_disabled: _builtins.bool
+    key_expiry_disabled: pulumi.Input[_builtins.bool]
     """
     Whether the device's key expiry is disabled
     """
-    last_seen: _builtins.str
+    last_seen: pulumi.Input[_builtins.str]
     """
     The last seen time of the device
     """
-    machine_key: _builtins.str
+    machine_key: pulumi.Input[_builtins.str]
     """
     The machine key of the device
     """
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     The full name of the device (e.g. `hostname.domain.ts.net`)
     """
-    node_id: _builtins.str
+    node_id: pulumi.Input[_builtins.str]
     """
     The preferred indentifier for a device.
     """
-    node_key: _builtins.str
+    node_key: pulumi.Input[_builtins.str]
     """
     The node key of the device
     """
-    os: _builtins.str
+    os: pulumi.Input[_builtins.str]
     """
     The operating system of the device
     """
-    tags: Sequence[_builtins.str]
+    tags: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     The tags applied to the device
     """
-    tailnet_lock_error: _builtins.str
+    tailnet_lock_error: pulumi.Input[_builtins.str]
     """
     The tailnet lock error for the device, if any
     """
-    tailnet_lock_key: _builtins.str
+    tailnet_lock_key: pulumi.Input[_builtins.str]
     """
     The tailnet lock key for the device, if any
     """
-    update_available: _builtins.bool
+    update_available: pulumi.Input[_builtins.bool]
     """
     Whether an update is available for the device
     """
-    user: _builtins.str
+    user: pulumi.Input[_builtins.str]
     """
     The user associated with the device
     """
@@ -352,49 +352,49 @@ class GetDevicesDeviceArgsDict(TypedDict):
 @pulumi.input_type
 class GetDevicesDeviceArgs:
     def __init__(__self__, *,
-                 addresses: Sequence[_builtins.str],
-                 authorized: _builtins.bool,
-                 blocks_incoming_connections: _builtins.bool,
-                 client_version: _builtins.str,
-                 created: _builtins.str,
-                 expires: _builtins.str,
-                 hostname: _builtins.str,
-                 id: _builtins.str,
-                 is_external: _builtins.bool,
-                 key_expiry_disabled: _builtins.bool,
-                 last_seen: _builtins.str,
-                 machine_key: _builtins.str,
-                 name: _builtins.str,
-                 node_id: _builtins.str,
-                 node_key: _builtins.str,
-                 os: _builtins.str,
-                 tags: Sequence[_builtins.str],
-                 tailnet_lock_error: _builtins.str,
-                 tailnet_lock_key: _builtins.str,
-                 update_available: _builtins.bool,
-                 user: _builtins.str):
+                 addresses: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 authorized: pulumi.Input[_builtins.bool],
+                 blocks_incoming_connections: pulumi.Input[_builtins.bool],
+                 client_version: pulumi.Input[_builtins.str],
+                 created: pulumi.Input[_builtins.str],
+                 expires: pulumi.Input[_builtins.str],
+                 hostname: pulumi.Input[_builtins.str],
+                 id: pulumi.Input[_builtins.str],
+                 is_external: pulumi.Input[_builtins.bool],
+                 key_expiry_disabled: pulumi.Input[_builtins.bool],
+                 last_seen: pulumi.Input[_builtins.str],
+                 machine_key: pulumi.Input[_builtins.str],
+                 name: pulumi.Input[_builtins.str],
+                 node_id: pulumi.Input[_builtins.str],
+                 node_key: pulumi.Input[_builtins.str],
+                 os: pulumi.Input[_builtins.str],
+                 tags: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]],
+                 tailnet_lock_error: pulumi.Input[_builtins.str],
+                 tailnet_lock_key: pulumi.Input[_builtins.str],
+                 update_available: pulumi.Input[_builtins.bool],
+                 user: pulumi.Input[_builtins.str]):
         """
-        :param Sequence[_builtins.str] addresses: The list of device's IPs
-        :param _builtins.bool authorized: Whether the device is authorized to access the tailnet
-        :param _builtins.bool blocks_incoming_connections: Whether the device blocks incoming connections
-        :param _builtins.str client_version: The Tailscale client version running on the device
-        :param _builtins.str created: The creation time of the device
-        :param _builtins.str expires: The expiry time of the device's key
-        :param _builtins.str hostname: The short hostname of the device
-        :param _builtins.str id: The ID of this resource.
-        :param _builtins.bool is_external: Whether the device is marked as external
-        :param _builtins.bool key_expiry_disabled: Whether the device's key expiry is disabled
-        :param _builtins.str last_seen: The last seen time of the device
-        :param _builtins.str machine_key: The machine key of the device
-        :param _builtins.str name: The full name of the device (e.g. `hostname.domain.ts.net`)
-        :param _builtins.str node_id: The preferred indentifier for a device.
-        :param _builtins.str node_key: The node key of the device
-        :param _builtins.str os: The operating system of the device
-        :param Sequence[_builtins.str] tags: The tags applied to the device
-        :param _builtins.str tailnet_lock_error: The tailnet lock error for the device, if any
-        :param _builtins.str tailnet_lock_key: The tailnet lock key for the device, if any
-        :param _builtins.bool update_available: Whether an update is available for the device
-        :param _builtins.str user: The user associated with the device
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] addresses: The list of device's IPs
+        :param pulumi.Input[_builtins.bool] authorized: Whether the device is authorized to access the tailnet
+        :param pulumi.Input[_builtins.bool] blocks_incoming_connections: Whether the device blocks incoming connections
+        :param pulumi.Input[_builtins.str] client_version: The Tailscale client version running on the device
+        :param pulumi.Input[_builtins.str] created: The creation time of the device
+        :param pulumi.Input[_builtins.str] expires: The expiry time of the device's key
+        :param pulumi.Input[_builtins.str] hostname: The short hostname of the device
+        :param pulumi.Input[_builtins.str] id: The ID of this resource.
+        :param pulumi.Input[_builtins.bool] is_external: Whether the device is marked as external
+        :param pulumi.Input[_builtins.bool] key_expiry_disabled: Whether the device's key expiry is disabled
+        :param pulumi.Input[_builtins.str] last_seen: The last seen time of the device
+        :param pulumi.Input[_builtins.str] machine_key: The machine key of the device
+        :param pulumi.Input[_builtins.str] name: The full name of the device (e.g. `hostname.domain.ts.net`)
+        :param pulumi.Input[_builtins.str] node_id: The preferred indentifier for a device.
+        :param pulumi.Input[_builtins.str] node_key: The node key of the device
+        :param pulumi.Input[_builtins.str] os: The operating system of the device
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] tags: The tags applied to the device
+        :param pulumi.Input[_builtins.str] tailnet_lock_error: The tailnet lock error for the device, if any
+        :param pulumi.Input[_builtins.str] tailnet_lock_key: The tailnet lock key for the device, if any
+        :param pulumi.Input[_builtins.bool] update_available: Whether an update is available for the device
+        :param pulumi.Input[_builtins.str] user: The user associated with the device
         """
         pulumi.set(__self__, "addresses", addresses)
         pulumi.set(__self__, "authorized", authorized)
@@ -420,263 +420,263 @@ class GetDevicesDeviceArgs:
 
     @_builtins.property
     @pulumi.getter
-    def addresses(self) -> Sequence[_builtins.str]:
+    def addresses(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         The list of device's IPs
         """
         return pulumi.get(self, "addresses")
 
     @addresses.setter
-    def addresses(self, value: Sequence[_builtins.str]):
+    def addresses(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "addresses", value)
 
     @_builtins.property
     @pulumi.getter
-    def authorized(self) -> _builtins.bool:
+    def authorized(self) -> pulumi.Input[_builtins.bool]:
         """
         Whether the device is authorized to access the tailnet
         """
         return pulumi.get(self, "authorized")
 
     @authorized.setter
-    def authorized(self, value: _builtins.bool):
+    def authorized(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "authorized", value)
 
     @_builtins.property
     @pulumi.getter(name="blocksIncomingConnections")
-    def blocks_incoming_connections(self) -> _builtins.bool:
+    def blocks_incoming_connections(self) -> pulumi.Input[_builtins.bool]:
         """
         Whether the device blocks incoming connections
         """
         return pulumi.get(self, "blocks_incoming_connections")
 
     @blocks_incoming_connections.setter
-    def blocks_incoming_connections(self, value: _builtins.bool):
+    def blocks_incoming_connections(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "blocks_incoming_connections", value)
 
     @_builtins.property
     @pulumi.getter(name="clientVersion")
-    def client_version(self) -> _builtins.str:
+    def client_version(self) -> pulumi.Input[_builtins.str]:
         """
         The Tailscale client version running on the device
         """
         return pulumi.get(self, "client_version")
 
     @client_version.setter
-    def client_version(self, value: _builtins.str):
+    def client_version(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "client_version", value)
 
     @_builtins.property
     @pulumi.getter
-    def created(self) -> _builtins.str:
+    def created(self) -> pulumi.Input[_builtins.str]:
         """
         The creation time of the device
         """
         return pulumi.get(self, "created")
 
     @created.setter
-    def created(self, value: _builtins.str):
+    def created(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "created", value)
 
     @_builtins.property
     @pulumi.getter
-    def expires(self) -> _builtins.str:
+    def expires(self) -> pulumi.Input[_builtins.str]:
         """
         The expiry time of the device's key
         """
         return pulumi.get(self, "expires")
 
     @expires.setter
-    def expires(self, value: _builtins.str):
+    def expires(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "expires", value)
 
     @_builtins.property
     @pulumi.getter
-    def hostname(self) -> _builtins.str:
+    def hostname(self) -> pulumi.Input[_builtins.str]:
         """
         The short hostname of the device
         """
         return pulumi.get(self, "hostname")
 
     @hostname.setter
-    def hostname(self, value: _builtins.str):
+    def hostname(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "hostname", value)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The ID of this resource.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
     @_builtins.property
     @pulumi.getter(name="isExternal")
-    def is_external(self) -> _builtins.bool:
+    def is_external(self) -> pulumi.Input[_builtins.bool]:
         """
         Whether the device is marked as external
         """
         return pulumi.get(self, "is_external")
 
     @is_external.setter
-    def is_external(self, value: _builtins.bool):
+    def is_external(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "is_external", value)
 
     @_builtins.property
     @pulumi.getter(name="keyExpiryDisabled")
-    def key_expiry_disabled(self) -> _builtins.bool:
+    def key_expiry_disabled(self) -> pulumi.Input[_builtins.bool]:
         """
         Whether the device's key expiry is disabled
         """
         return pulumi.get(self, "key_expiry_disabled")
 
     @key_expiry_disabled.setter
-    def key_expiry_disabled(self, value: _builtins.bool):
+    def key_expiry_disabled(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "key_expiry_disabled", value)
 
     @_builtins.property
     @pulumi.getter(name="lastSeen")
-    def last_seen(self) -> _builtins.str:
+    def last_seen(self) -> pulumi.Input[_builtins.str]:
         """
         The last seen time of the device
         """
         return pulumi.get(self, "last_seen")
 
     @last_seen.setter
-    def last_seen(self, value: _builtins.str):
+    def last_seen(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "last_seen", value)
 
     @_builtins.property
     @pulumi.getter(name="machineKey")
-    def machine_key(self) -> _builtins.str:
+    def machine_key(self) -> pulumi.Input[_builtins.str]:
         """
         The machine key of the device
         """
         return pulumi.get(self, "machine_key")
 
     @machine_key.setter
-    def machine_key(self, value: _builtins.str):
+    def machine_key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "machine_key", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         The full name of the device (e.g. `hostname.domain.ts.net`)
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter(name="nodeId")
-    def node_id(self) -> _builtins.str:
+    def node_id(self) -> pulumi.Input[_builtins.str]:
         """
         The preferred indentifier for a device.
         """
         return pulumi.get(self, "node_id")
 
     @node_id.setter
-    def node_id(self, value: _builtins.str):
+    def node_id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "node_id", value)
 
     @_builtins.property
     @pulumi.getter(name="nodeKey")
-    def node_key(self) -> _builtins.str:
+    def node_key(self) -> pulumi.Input[_builtins.str]:
         """
         The node key of the device
         """
         return pulumi.get(self, "node_key")
 
     @node_key.setter
-    def node_key(self, value: _builtins.str):
+    def node_key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "node_key", value)
 
     @_builtins.property
     @pulumi.getter
-    def os(self) -> _builtins.str:
+    def os(self) -> pulumi.Input[_builtins.str]:
         """
         The operating system of the device
         """
         return pulumi.get(self, "os")
 
     @os.setter
-    def os(self, value: _builtins.str):
+    def os(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "os", value)
 
     @_builtins.property
     @pulumi.getter
-    def tags(self) -> Sequence[_builtins.str]:
+    def tags(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         The tags applied to the device
         """
         return pulumi.get(self, "tags")
 
     @tags.setter
-    def tags(self, value: Sequence[_builtins.str]):
+    def tags(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "tags", value)
 
     @_builtins.property
     @pulumi.getter(name="tailnetLockError")
-    def tailnet_lock_error(self) -> _builtins.str:
+    def tailnet_lock_error(self) -> pulumi.Input[_builtins.str]:
         """
         The tailnet lock error for the device, if any
         """
         return pulumi.get(self, "tailnet_lock_error")
 
     @tailnet_lock_error.setter
-    def tailnet_lock_error(self, value: _builtins.str):
+    def tailnet_lock_error(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "tailnet_lock_error", value)
 
     @_builtins.property
     @pulumi.getter(name="tailnetLockKey")
-    def tailnet_lock_key(self) -> _builtins.str:
+    def tailnet_lock_key(self) -> pulumi.Input[_builtins.str]:
         """
         The tailnet lock key for the device, if any
         """
         return pulumi.get(self, "tailnet_lock_key")
 
     @tailnet_lock_key.setter
-    def tailnet_lock_key(self, value: _builtins.str):
+    def tailnet_lock_key(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "tailnet_lock_key", value)
 
     @_builtins.property
     @pulumi.getter(name="updateAvailable")
-    def update_available(self) -> _builtins.bool:
+    def update_available(self) -> pulumi.Input[_builtins.bool]:
         """
         Whether an update is available for the device
         """
         return pulumi.get(self, "update_available")
 
     @update_available.setter
-    def update_available(self, value: _builtins.bool):
+    def update_available(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "update_available", value)
 
     @_builtins.property
     @pulumi.getter
-    def user(self) -> _builtins.str:
+    def user(self) -> pulumi.Input[_builtins.str]:
         """
         The user associated with the device
         """
         return pulumi.get(self, "user")
 
     @user.setter
-    def user(self, value: _builtins.str):
+    def user(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "user", value)
 
 
 class GetDevicesFilterArgsDict(TypedDict):
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     The name must be a top-level device property, e.g. isEphemeral, tags, hostname, etc.
     """
-    values: Sequence[_builtins.str]
+    values: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]
     """
     The list of values to filter for. Values are matched as exact matches.
     """
@@ -684,86 +684,86 @@ class GetDevicesFilterArgsDict(TypedDict):
 @pulumi.input_type
 class GetDevicesFilterArgs:
     def __init__(__self__, *,
-                 name: _builtins.str,
-                 values: Sequence[_builtins.str]):
+                 name: pulumi.Input[_builtins.str],
+                 values: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         """
-        :param _builtins.str name: The name must be a top-level device property, e.g. isEphemeral, tags, hostname, etc.
-        :param Sequence[_builtins.str] values: The list of values to filter for. Values are matched as exact matches.
+        :param pulumi.Input[_builtins.str] name: The name must be a top-level device property, e.g. isEphemeral, tags, hostname, etc.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] values: The list of values to filter for. Values are matched as exact matches.
         """
         pulumi.set(__self__, "name", name)
         pulumi.set(__self__, "values", values)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         The name must be a top-level device property, e.g. isEphemeral, tags, hostname, etc.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def values(self) -> Sequence[_builtins.str]:
+    def values(self) -> pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]:
         """
         The list of values to filter for. Values are matched as exact matches.
         """
         return pulumi.get(self, "values")
 
     @values.setter
-    def values(self, value: Sequence[_builtins.str]):
+    def values(self, value: pulumi.Input[Sequence[pulumi.Input[_builtins.str]]]):
         pulumi.set(self, "values", value)
 
 
 class GetUsersUserArgsDict(TypedDict):
-    created: _builtins.str
+    created: pulumi.Input[_builtins.str]
     """
     The time the user joined their tailnet.
     """
-    currently_connected: _builtins.bool
+    currently_connected: pulumi.Input[_builtins.bool]
     """
     true when the user has a node currently connected to the control server.
     """
-    device_count: _builtins.int
+    device_count: pulumi.Input[_builtins.int]
     """
     Number of devices the user owns.
     """
-    display_name: _builtins.str
+    display_name: pulumi.Input[_builtins.str]
     """
     The name of the user.
     """
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     The unique identifier for the user.
     """
-    last_seen: _builtins.str
+    last_seen: pulumi.Input[_builtins.str]
     """
     The later of either: a) The last time any of the user's nodes were connected to the network or b) The last time the user authenticated to any tailscale service, including the admin panel.
     """
-    login_name: _builtins.str
+    login_name: pulumi.Input[_builtins.str]
     """
     The emailish login name of the user.
     """
-    profile_pic_url: _builtins.str
+    profile_pic_url: pulumi.Input[_builtins.str]
     """
     The profile pic URL for the user.
     """
-    role: _builtins.str
+    role: pulumi.Input[_builtins.str]
     """
     The role of the user.
     """
-    status: _builtins.str
+    status: pulumi.Input[_builtins.str]
     """
     The status of the user.
     """
-    tailnet_id: _builtins.str
+    tailnet_id: pulumi.Input[_builtins.str]
     """
     The tailnet that owns the user.
     """
-    type: _builtins.str
+    type: pulumi.Input[_builtins.str]
     """
     The type of relation this user has to the tailnet associated with the request.
     """
@@ -771,31 +771,31 @@ class GetUsersUserArgsDict(TypedDict):
 @pulumi.input_type
 class GetUsersUserArgs:
     def __init__(__self__, *,
-                 created: _builtins.str,
-                 currently_connected: _builtins.bool,
-                 device_count: _builtins.int,
-                 display_name: _builtins.str,
-                 id: _builtins.str,
-                 last_seen: _builtins.str,
-                 login_name: _builtins.str,
-                 profile_pic_url: _builtins.str,
-                 role: _builtins.str,
-                 status: _builtins.str,
-                 tailnet_id: _builtins.str,
-                 type: _builtins.str):
+                 created: pulumi.Input[_builtins.str],
+                 currently_connected: pulumi.Input[_builtins.bool],
+                 device_count: pulumi.Input[_builtins.int],
+                 display_name: pulumi.Input[_builtins.str],
+                 id: pulumi.Input[_builtins.str],
+                 last_seen: pulumi.Input[_builtins.str],
+                 login_name: pulumi.Input[_builtins.str],
+                 profile_pic_url: pulumi.Input[_builtins.str],
+                 role: pulumi.Input[_builtins.str],
+                 status: pulumi.Input[_builtins.str],
+                 tailnet_id: pulumi.Input[_builtins.str],
+                 type: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str created: The time the user joined their tailnet.
-        :param _builtins.bool currently_connected: true when the user has a node currently connected to the control server.
-        :param _builtins.int device_count: Number of devices the user owns.
-        :param _builtins.str display_name: The name of the user.
-        :param _builtins.str id: The unique identifier for the user.
-        :param _builtins.str last_seen: The later of either: a) The last time any of the user's nodes were connected to the network or b) The last time the user authenticated to any tailscale service, including the admin panel.
-        :param _builtins.str login_name: The emailish login name of the user.
-        :param _builtins.str profile_pic_url: The profile pic URL for the user.
-        :param _builtins.str role: The role of the user.
-        :param _builtins.str status: The status of the user.
-        :param _builtins.str tailnet_id: The tailnet that owns the user.
-        :param _builtins.str type: The type of relation this user has to the tailnet associated with the request.
+        :param pulumi.Input[_builtins.str] created: The time the user joined their tailnet.
+        :param pulumi.Input[_builtins.bool] currently_connected: true when the user has a node currently connected to the control server.
+        :param pulumi.Input[_builtins.int] device_count: Number of devices the user owns.
+        :param pulumi.Input[_builtins.str] display_name: The name of the user.
+        :param pulumi.Input[_builtins.str] id: The unique identifier for the user.
+        :param pulumi.Input[_builtins.str] last_seen: The later of either: a) The last time any of the user's nodes were connected to the network or b) The last time the user authenticated to any tailscale service, including the admin panel.
+        :param pulumi.Input[_builtins.str] login_name: The emailish login name of the user.
+        :param pulumi.Input[_builtins.str] profile_pic_url: The profile pic URL for the user.
+        :param pulumi.Input[_builtins.str] role: The role of the user.
+        :param pulumi.Input[_builtins.str] status: The status of the user.
+        :param pulumi.Input[_builtins.str] tailnet_id: The tailnet that owns the user.
+        :param pulumi.Input[_builtins.str] type: The type of relation this user has to the tailnet associated with the request.
         """
         pulumi.set(__self__, "created", created)
         pulumi.set(__self__, "currently_connected", currently_connected)
@@ -812,146 +812,146 @@ class GetUsersUserArgs:
 
     @_builtins.property
     @pulumi.getter
-    def created(self) -> _builtins.str:
+    def created(self) -> pulumi.Input[_builtins.str]:
         """
         The time the user joined their tailnet.
         """
         return pulumi.get(self, "created")
 
     @created.setter
-    def created(self, value: _builtins.str):
+    def created(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "created", value)
 
     @_builtins.property
     @pulumi.getter(name="currentlyConnected")
-    def currently_connected(self) -> _builtins.bool:
+    def currently_connected(self) -> pulumi.Input[_builtins.bool]:
         """
         true when the user has a node currently connected to the control server.
         """
         return pulumi.get(self, "currently_connected")
 
     @currently_connected.setter
-    def currently_connected(self, value: _builtins.bool):
+    def currently_connected(self, value: pulumi.Input[_builtins.bool]):
         pulumi.set(self, "currently_connected", value)
 
     @_builtins.property
     @pulumi.getter(name="deviceCount")
-    def device_count(self) -> _builtins.int:
+    def device_count(self) -> pulumi.Input[_builtins.int]:
         """
         Number of devices the user owns.
         """
         return pulumi.get(self, "device_count")
 
     @device_count.setter
-    def device_count(self, value: _builtins.int):
+    def device_count(self, value: pulumi.Input[_builtins.int]):
         pulumi.set(self, "device_count", value)
 
     @_builtins.property
     @pulumi.getter(name="displayName")
-    def display_name(self) -> _builtins.str:
+    def display_name(self) -> pulumi.Input[_builtins.str]:
         """
         The name of the user.
         """
         return pulumi.get(self, "display_name")
 
     @display_name.setter
-    def display_name(self, value: _builtins.str):
+    def display_name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "display_name", value)
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         The unique identifier for the user.
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
     @_builtins.property
     @pulumi.getter(name="lastSeen")
-    def last_seen(self) -> _builtins.str:
+    def last_seen(self) -> pulumi.Input[_builtins.str]:
         """
         The later of either: a) The last time any of the user's nodes were connected to the network or b) The last time the user authenticated to any tailscale service, including the admin panel.
         """
         return pulumi.get(self, "last_seen")
 
     @last_seen.setter
-    def last_seen(self, value: _builtins.str):
+    def last_seen(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "last_seen", value)
 
     @_builtins.property
     @pulumi.getter(name="loginName")
-    def login_name(self) -> _builtins.str:
+    def login_name(self) -> pulumi.Input[_builtins.str]:
         """
         The emailish login name of the user.
         """
         return pulumi.get(self, "login_name")
 
     @login_name.setter
-    def login_name(self, value: _builtins.str):
+    def login_name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "login_name", value)
 
     @_builtins.property
     @pulumi.getter(name="profilePicUrl")
-    def profile_pic_url(self) -> _builtins.str:
+    def profile_pic_url(self) -> pulumi.Input[_builtins.str]:
         """
         The profile pic URL for the user.
         """
         return pulumi.get(self, "profile_pic_url")
 
     @profile_pic_url.setter
-    def profile_pic_url(self, value: _builtins.str):
+    def profile_pic_url(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "profile_pic_url", value)
 
     @_builtins.property
     @pulumi.getter
-    def role(self) -> _builtins.str:
+    def role(self) -> pulumi.Input[_builtins.str]:
         """
         The role of the user.
         """
         return pulumi.get(self, "role")
 
     @role.setter
-    def role(self, value: _builtins.str):
+    def role(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "role", value)
 
     @_builtins.property
     @pulumi.getter
-    def status(self) -> _builtins.str:
+    def status(self) -> pulumi.Input[_builtins.str]:
         """
         The status of the user.
         """
         return pulumi.get(self, "status")
 
     @status.setter
-    def status(self, value: _builtins.str):
+    def status(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "status", value)
 
     @_builtins.property
     @pulumi.getter(name="tailnetId")
-    def tailnet_id(self) -> _builtins.str:
+    def tailnet_id(self) -> pulumi.Input[_builtins.str]:
         """
         The tailnet that owns the user.
         """
         return pulumi.get(self, "tailnet_id")
 
     @tailnet_id.setter
-    def tailnet_id(self, value: _builtins.str):
+    def tailnet_id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "tailnet_id", value)
 
     @_builtins.property
     @pulumi.getter
-    def type(self) -> _builtins.str:
+    def type(self) -> pulumi.Input[_builtins.str]:
         """
         The type of relation this user has to the tailnet associated with the request.
         """
         return pulumi.get(self, "type")
 
     @type.setter
-    def type(self, value: _builtins.str):
+    def type(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "type", value)
 
 
