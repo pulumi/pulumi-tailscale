@@ -133,9 +133,9 @@ def get_devices(devices: Optional[Sequence[Union['GetDevicesDeviceArgs', 'GetDev
         filters=pulumi.get(__ret__, 'filters'),
         id=pulumi.get(__ret__, 'id'),
         name_prefix=pulumi.get(__ret__, 'name_prefix'))
-def get_devices_output(devices: pulumi.Input[Optional[Optional[Sequence[Union['GetDevicesDeviceArgs', 'GetDevicesDeviceArgsDict', 'outputs.GetDevicesDeviceResult']]]]] = None,
-                       filters: pulumi.Input[Optional[Optional[Sequence[Union['GetDevicesFilterArgs', 'GetDevicesFilterArgsDict', 'outputs.GetDevicesFilterResult']]]]] = None,
-                       name_prefix: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_devices_output(devices: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetDevicesDeviceArgs', 'GetDevicesDeviceArgsDict', 'outputs.GetDevicesDeviceResult']]]]] = None,
+                       filters: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetDevicesFilterArgs', 'GetDevicesFilterArgsDict', 'outputs.GetDevicesFilterResult']]]]] = None,
+                       name_prefix: pulumi.Input[Optional[_builtins.str]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDevicesResult]:
     """
     The devices data source describes a list of devices in a tailnet

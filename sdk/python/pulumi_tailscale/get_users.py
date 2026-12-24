@@ -120,9 +120,9 @@ def get_users(role: Optional[_builtins.str] = None,
         role=pulumi.get(__ret__, 'role'),
         type=pulumi.get(__ret__, 'type'),
         users=pulumi.get(__ret__, 'users'))
-def get_users_output(role: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                     type: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                     users: pulumi.Input[Optional[Optional[Sequence[Union['GetUsersUserArgs', 'GetUsersUserArgsDict', 'outputs.GetUsersUserResult']]]]] = None,
+def get_users_output(role: pulumi.Input[Optional[_builtins.str]] = None,
+                     type: pulumi.Input[Optional[_builtins.str]] = None,
+                     users: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetUsersUserArgs', 'GetUsersUserArgsDict', 'outputs.GetUsersUserResult']]]]] = None,
                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetUsersResult]:
     """
     The users data source describes a list of users in a tailnet
